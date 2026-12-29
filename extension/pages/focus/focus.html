@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ProDuckTive</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+
+<body>
+<h2>ProDuckTive 🦆</h2>
+
+<div class="tabs">
+    <a href="../blacklist/blacklist.html" class="tab-button">Blacklist</a>
+    <a href="../whitelist/whitelist.html" class="tab-button">Whitelist</a>
+    <a href="../youtube/youtube.html" class="tab-button">YouTube</a>
+    <a href="../twitch/twitch.html" class="tab-button">Twitch</a>
+    <a href="#" class="tab-button active">Focus</a>
+</div>
+
+<div id="focus-tab" class="tab-content active">
+    <textarea id="focusInput" placeholder="Enter your main focus... &#10;Format: Focus name | URL "></textarea>
+    <textarea id="tasksInput" placeholder="Enter your tasks... &#10;Format: Task name | URL "></textarea>
+    <button id="focusSave">Save</button>
+    <button id="focusLoad">Load</button>
+</div>
+
+<input type="file" id="focusFileInput" accept=".txt" style="display: none;">
+<div id="statusMessage" class="statusMessage" style="display: none;"></div>
+</body>
+
+<script src="focus.js"></script>
+</html>

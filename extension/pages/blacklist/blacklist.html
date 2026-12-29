@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>ProDuckTive</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="../../css/styles.css">
+    </head>
+
+    <body>
+        <h2>ProDuckTive 🦆</h2>
+
+        <div class="tabs">
+            <a href="#" class="tab-button active">Blacklist</a>
+            <a href="../whitelist/whitelist.html" class="tab-button">Whitelist</a>
+            <a href="../youtube/youtube.html" class="tab-button">YouTube</a>
+            <a href="../twitch/twitch.html" class="tab-button">Twitch</a>
+            <a href="../focus/focus.html" class="tab-button">Focus</a>
+
+        </div>
+
+        <div id="blocklist-tab" class="tab-content active">
+            <textarea id="blacklistInput" placeholder="Enter blacklisted websites..."></textarea>
+            <button id="blacklistSave">Save</button>
+            <button id="blacklistLoad">Load</button>
+        </div>
+
+        <input type="file" id="blacklistFileInput" accept=".txt" style="display: none;">
+
+        <div id="statusMessage" class="statusMessage" style="display: none;"></div>
+
+    </body>
+
+    <script src="blacklist.js"></script>
+
+</html>
